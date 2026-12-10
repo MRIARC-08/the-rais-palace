@@ -1,42 +1,44 @@
-# White Palace Marriage Hall, Mau - Demo 1, editorial
+# The Rai's Palace, Mau - concept page
 
-Live: https://mriarc-08.github.io/white-palace-d1/
-Older Netlify mirror, badge in the corner: https://white-palace-editorial.netlify.app
+Live: https://mriarc-08.github.io/the-rais-palace/
 
 One page, one file (index.html), no build step. Open index.html in any browser at 390px wide.
 
 ## What this is
-A design concept for the hall, not its website. The footer says so on the page.
+A design concept for the venue, not its website. The footer says so on the page.
+
+## Type-led, with no photograph
+This page carries no photograph of the venue, on purpose. The only images reachable for it were
+either about 200px wide (the Google listing serves them at that size to this session, which is
+thumbnail quality) or of doubtful identity: the Tripadvisor gallery attached to the listing
+includes a frame whose signage reads "Kalika Haveli", a different property. A wrong building on a
+page sent to the venue is worse than no photograph, so the page leads with type and rules instead.
+If the venue supplies its own photographs, they drop into the same slots the other demo uses.
 
 ## The form is demo grade
 On submit the form shows a confirmation state and stops. There is no backend, no endpoint and no
 third party: nothing is sent anywhere and no data leaves the browser. With JavaScript off the form
-falls back to its action, which opens a WhatsApp chat with the hall's number.
+falls back to its action, which opens a WhatsApp chat with the venue's number.
 
-## Facts on the page
-Name, address, phone number, 4.1 stars from 592 Google reviews, "since 2012", 24-hour opening,
-50 cars with valet, changing room, outside caterer allowed, outside decor and DJ not allowed, the
-two halls with the capacity bands from their public listings (air-conditioned 200-500, open air
-500+), and one review quoted verbatim.
+## Facts on the page, and where each came from
+- Name, address (Ballia Modh, Mau, Uttar Pradesh 275101), phone (+91 94155 46730), 4.4 stars from
+  419 reviews, listed as a hotel, check-in 12:00 PM, check-out 11:00 AM, free parking, free Wi-Fi,
+  paid breakfast, air-conditioning: the venue's own Google listing, read on 11 December 2026.
+- The restaurant is claimed only as part of the business's own name, which is "marriage hall, hotel
+  & restaurant". No claim is made about its menu, hours or seating.
 
-Left out because it could not be verified: prices, availability, an email address, per-hall
-capacity as a single number, seating style, catering, and any claim about a stage, mandap or floor.
-
-## Photographs
-Seven, all from the venue's own public Google listing. The hero is p8, the courtyard with the
-balconies on a wedding night, converted to greyscale with a small contrast lift. Captions describe
-what is visible in the frame and nothing more.
+Left out on purpose: capacity, hall size, number of rooms, catering terms, decor and DJ rules, and
+any price. None of that is published for this venue, and nothing was borrowed from another hall's
+page to fill the gap. No review quote is used because none could be read in full for this venue.
 
 ## Fonts
-Instrument Serif (roman and italic) and Archivo, latin subsets, self-hosted woff2, preloaded.
-78KB total. No Google Fonts request, no third-party request at all.
+Instrument Serif and Archivo, latin subsets, self-hosted woff2, preloaded. No Google Fonts request,
+no third-party request at all.
 
 ## Motion
-Hero settles from scale 1.055 to 1 over 1.4s; the name, subtitle, lede and meta line rise 10px in a
-90ms stagger; blocks fade up 12px as they enter the viewport (one IntersectionObserver); press
-states are CSS only. Everything is a transform or opacity. Without JavaScript the page is fully
-readable and every reveal element is already visible.
+Text rises on load, blocks fade up on entry through one IntersectionObserver, CSS press states.
+Without JavaScript the page is fully readable.
 
 ## Hosting
-Netlify free tier. noindex is set three ways: the meta robots tag, an X-Robots-Tag header in
-_headers, and robots.txt.
+GitHub Pages under the owner's account. noindex is set by the meta robots tag and by robots.txt.
+The _headers file is kept for hosts that honour it; GitHub Pages does not.
